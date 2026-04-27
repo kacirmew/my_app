@@ -1,0 +1,55 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:DEP-{YYYY}-{MM}-{DD}-{#####}",
+ "creation": "2026-04-27 15:22:02.833821",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "nm_departemen",
+  "deskripsi"
+ ],
+ "fields": [
+  {
+   "fieldname": "nm_departemen",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nama Departemen"
+  },
+  {
+   "fieldname": "deskripsi",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "deskripsi"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-27 15:41:43.107868",
+ "modified_by": "Administrator",
+ "module": "my_app",
+ "name": "Departemen",
+ "naming_rule": "Expression (old style)",
+ "owner": "febri@paratekno.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "nm_departemen"
+}

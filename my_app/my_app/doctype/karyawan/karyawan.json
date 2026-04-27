@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:KAR-{YYYY}-{MM}-{DD}-{#####}",
+ "creation": "2026-04-27 15:18:38.633320",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "nik",
+  "nama",
+  "hp",
+  "j_kelamin",
+  "depart"
+ ],
+ "fields": [
+  {
+   "fieldname": "nik",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "nik"
+  },
+  {
+   "fieldname": "nama",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "nama",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hp",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "HP"
+  },
+  {
+   "fieldname": "j_kelamin",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Jenis kelamin",
+   "options": "laki-laki\nperempuan"
+  },
+  {
+   "fieldname": "depart",
+   "fieldtype": "Link",
+   "label": "Departemen",
+   "options": "Departemen"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-27 15:44:11.591968",
+ "modified_by": "Administrator",
+ "module": "my_app",
+ "name": "Karyawan",
+ "naming_rule": "Expression (old style)",
+ "owner": "febri@paratekno.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "nama",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "nama"
+}
